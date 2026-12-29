@@ -1,0 +1,37 @@
+{
+  "clean": {
+    "textiles": 56,
+    "median_half_width_90": 7.907335151196278,
+    "median_spread_within_before": 1.8397185781021728,
+    "median_spread_within": 1.569842294147801,
+    "flagged_more_than_half": 4,
+    "rmse_of_textile_mean": 4.928061929940836,
+    "interval_covers_label": 0.8928571428571429,
+    "block_interval_covers_label": 0.9071004769069804,
+    "covers_label_when_not_flagged": 0.8846153846153846,
+    "not_flagged": 52
+  },
+  "outlier": {
+    "textiles": 11,
+    "median_half_width_90": 9.54828674242335,
+    "median_spread_within_before": 2.6783894174037535,
+    "median_spread_within": 2.0301140516725504,
+    "flagged_more_than_half": 6,
+    "rmse_of_textile_mean": 55.26281297762305,
+    "interval_covers_label": 0.09090909090909091,
+    "block_interval_covers_label": 0.12975457852801162,
+    "covers_label_when_not_flagged": 0.0,
+    "not_flagged": 5
+  },
+  "unknown": {
+    "textiles": 3,
+    "median_half_width_90": 7.8966741767576805,
+    "median_spread_within_before": 1.9270637120451952,
+    "median_spread_within": 1.6034676531572372,
+    "flagged_more_than_half": 0
+  },
+  "rank_correlation_model_spread_vs_error": {
+    "clean": 0.06281613123718387,
+    "clean_and_outliers": 0.21641791044776118
+  }
+}

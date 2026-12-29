@@ -1,0 +1,203 @@
+{
+  "own_data": {
+    "loo_same_range": 4.800687442420147,
+    "nested_article_range": 5.45
+  },
+  "limits_t2_q": [
+    13.806462317716926,
+    0.8246424277123551
+  ],
+  "groups": {
+    "cloth": {
+      "rmse": {
+        "value": 12.24,
+        "low": 6.8,
+        "high": 17.39
+      },
+      "bias": {
+        "value": 7.2,
+        "low": 5.05,
+        "high": 9.93
+      },
+      "slope": {
+        "value": 1.05,
+        "low": 1.0,
+        "high": 1.1
+      },
+      "specimens": 61,
+      "fabrics": 61,
+      "flagged": 54,
+      "flagged_t2": 9,
+      "flagged_q": 47,
+      "rmse_guessing_vtt_mean": 51.86,
+      "rmse_if_viscose_counts": 12.24
+    },
+    "elastane or viscose": {
+      "rmse": {
+        "value": 73.05,
+        "low": 49.22,
+        "high": 92.79
+      },
+      "bias": {
+        "value": 56.15,
+        "low": 32.04,
+        "high": 81.65
+      },
+      "slope": {
+        "value": 0.26,
+        "low": -0.31,
+        "high": 0.95
+      },
+      "specimens": 13,
+      "fabrics": 13,
+      "flagged": 12,
+      "flagged_t2": 8,
+      "flagged_q": 11,
+      "rmse_guessing_vtt_mean": 34.06,
+      "rmse_if_viscose_counts": 24.89
+    },
+    "loose fibres": {
+      "rmse": {
+        "value": 12.11,
+        "low": 10.12,
+        "high": 14.03
+      },
+      "bias": {
+        "value": 10.64,
+        "low": 8.82,
+        "high": 12.41
+      },
+      "slope": {
+        "value": 0.9,
+        "low": 0.86,
+        "high": 0.94
+      },
+      "specimens": 61,
+      "fabrics": 21,
+      "flagged": 6,
+      "flagged_t2": 0,
+      "flagged_q": 6,
+      "rmse_guessing_vtt_mean": 31.13,
+      "rmse_if_viscose_counts": 12.11
+    },
+    "unlearned fibres": {
+      "rmse": {
+        "value": 26.82,
+        "low": 17.86,
+        "high": 34.19
+      },
+      "bias": {
+        "value": -0.6,
+        "low": -12.71,
+        "high": 11.01
+      },
+      "slope": {
+        "value": 0.49,
+        "low": 0.39,
+        "high": 0.68
+      },
+      "specimens": 20,
+      "fabrics": 20,
+      "flagged": 20,
+      "flagged_t2": 20,
+      "flagged_q": 20,
+      "rmse_guessing_vtt_mean": 43.76,
+      "rmse_if_viscose_counts": 22.31
+    }
+  },
+  "repair": [
+    {
+      "k": 2,
+      "none": [
+        12.39,
+        12.22,
+        12.43
+      ],
+      "line": [
+        11.22,
+        9.52,
+        19.23
+      ],
+      "add": [
+        8.28,
+        6.43,
+        9.87
+      ],
+      "nist_only": [
+        4.72,
+        3.63,
+        14.18
+      ]
+    },
+    {
+      "k": 4,
+      "none": [
+        12.52,
+        10.57,
+        12.61
+      ],
+      "line": [
+        10.78,
+        9.55,
+        16.8
+      ],
+      "add": [
+        6.88,
+        5.36,
+        8.9
+      ],
+      "nist_only": [
+        5.32,
+        3.65,
+        9.13
+      ]
+    },
+    {
+      "k": 8,
+      "none": [
+        12.8,
+        10.36,
+        12.98
+      ],
+      "line": [
+        10.3,
+        9.71,
+        13.72
+      ],
+      "add": [
+        6.02,
+        4.75,
+        7.2
+      ],
+      "nist_only": [
+        6.24,
+        3.28,
+        12.14
+      ]
+    },
+    {
+      "k": 16,
+      "none": [
+        13.22,
+        10.34,
+        13.75
+      ],
+      "line": [
+        10.36,
+        8.48,
+        11.19
+      ],
+      "add": [
+        5.16,
+        4.08,
+        7.36
+      ],
+      "nist_only": [
+        3.72,
+        2.72,
+        13.48
+      ]
+    }
+  ],
+  "repeat_sd_median": 1.1161647230008676
+}

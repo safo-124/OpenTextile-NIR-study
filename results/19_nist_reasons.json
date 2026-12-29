@@ -1,0 +1,294 @@
+{
+  "errors": {
+    "cloth": 12.235311903545782,
+    "cloth_without_sulphur_black": 7.4537013896975814,
+    "loose": 12.107734758558538,
+    "pure_cotton_without_sulphur_black": {
+      "n": 38,
+      "bias": 5.03657894736842
+    },
+    "pure_polyester": {
+      "n": 9,
+      "bias": -0.5055555555555556
+    },
+    "blends": {
+      "n": 12,
+      "bias": 12.019999999999998,
+      "rmse": 13.02829676767714
+    }
+  },
+  "two_faced": {
+    "D04": {
+      "benchtop": [
+        55.0,
+        59.6,
+        61.3,
+        61.6,
+        83.3,
+        83.5,
+        85.4
+      ],
+      "handheld F": [
+        54.3,
+        56.1,
+        56.3,
+        57.6,
+        87.1,
+        88.1,
+        88.2
+      ],
+      "handheld S": [
+        65.6,
+        69.2,
+        70.2,
+        71.2,
+        78.0,
+        85.2,
+        86.8
+      ]
+    },
+    "D06": {
+      "benchtop": [
+        6.2,
+        7.1,
+        7.5,
+        71.0,
+        71.3,
+        73.1,
+        74.9
+      ],
+      "handheld F": [
+        7.7,
+        7.8,
+        7.9,
+        8.2,
+        75.3,
+        78.8,
+        79.4
+      ],
+      "handheld S": [
+        37.6,
+        38.0,
+        38.5,
+        77.1,
+        77.6,
+        78.3,
+        81.0
+      ]
+    },
+    "D11": {
+      "benchtop": [
+        3.8,
+        3.9,
+        4.0,
+        75.3,
+        75.7,
+        76.4,
+        76.5
+      ],
+      "handheld F": [
+        2.3,
+        2.3,
+        2.6,
+        3.2,
+        77.0,
+        77.1,
+        77.5
+      ],
+      "handheld S": [
+        29.3,
+        33.8,
+        34.4,
+        78.6,
+        79.4,
+        79.8,
+        82.1
+      ]
+    }
+  },
+  "humidity": {
+    "specimens": 38,
+    "days": 13,
+    "rank_corr_error": 0.8186813186813187,
+    "rank_corr_water_band": 0.8901098901098902,
+    "points_per_10_percent_rh": 2.1456074463852834,
+    "standard_error": 0.569081782772261
+  },
+  "components": [
+    {
+      "components": 1,
+      "vtt_leave_one_out": 6.1809827090746845,
+      "cloth": 5.460016952844415,
+      "cloth_without_sulphur_black": 5.1612733062874385,
+      "loose": 7.78182126677946
+    },
+    {
+      "components": 2,
+      "vtt_leave_one_out": 5.33178830893606,
+      "cloth": 7.64353396223238,
+      "cloth_without_sulphur_black": 7.246177391486624,
+      "loose": 9.826648553704308
+    },
+    {
+      "components": 3,
+      "vtt_leave_one_out": 4.739581791575693,
+      "cloth": 8.653158731530965,
+      "cloth_without_sulphur_black": 7.5754334460463255,
+      "loose": 12.002861604693049
+    },
+    {
+      "components": 4,
+      "vtt_leave_one_out": 4.800687442420147,
+      "cloth": 12.235886172385996,
+      "cloth_without_sulphur_black": 7.454285649228045,
+      "loose": 12.107742075817663
+    },
+    {
+      "components": 5,
+      "vtt_leave_one_out": 4.951450858674621,
+      "cloth": 13.475617450547379,
+      "cloth_without_sulphur_black": 8.987411962550283,
+      "loose": 13.9062750797474
+    },
+    {
+      "components": 6,
+      "vtt_leave_one_out": 5.072563176707711,
+      "cloth": 19.89190642835101,
+      "cloth_without_sulphur_black": 12.430083638733567,
+      "loose": 15.35772817558524
+    },
+    {
+      "components": 7,
+      "vtt_leave_one_out": 5.277875005591452,
+      "cloth": 23.04898022750901,
+      "cloth_without_sulphur_black": 12.692442745124785,
+      "loose": 16.46493784811155
+    },
+    {
+      "components": 8,
+      "vtt_leave_one_out": 5.328711048756878,
+      "cloth": 28.04408140456927,
+      "cloth_without_sulphur_black": 17.459985891830417,
+      "loose": 19.08923557657557
+    }
+  ],
+  "warning": {
+    "cloth, flagged": {
+      "n": 54,
+      "rmse": 12.65622983766112
+    },
+    "cloth, passed": {
+      "n": 7,
+      "rmse": 8.29927707695074
+    },
+    "loose fibres, flagged": {
+      "n": 6,
+      "rmse": 4.714514821272706
+    },
+    "loose fibres, passed": {
+      "n": 55,
+      "rmse": 12.655628859056424
+    },
+    "score_as_multiple_of_limit": {
+      "cloth without sulphur black, highest": 3.661,
+      "sulphur black, lowest": 138.899,
+      "unlearned fibres, lowest": 4.268
+    }
+  },
+  "loose_own_model_rmse": 5.779924364742062,
+  "loose_batch_sd": 2.973622930590449,
+  "repair_without_sulphur_black": [
+    {
+      "k": 2,
+      "none": [
+        7.49,
+        7.31,
+        7.56
+      ],
+      "line": [
+        6.04,
+        4.85,
+        16.4
+      ],
+      "add": [
+        5.53,
+        4.62,
+        6.33
+      ],
+      "nist_only": [
+        3.92,
+        3.42,
+        10.44
+      ]
+    },
+    {
+      "k": 4,
+      "none": [
+        7.5,
+        7.14,
+        7.63
+      ],
+      "line": [
+        5.67,
+        4.86,
+        10.36
+      ],
+      "add": [
+        5.09,
+        4.5,
+        5.89
+      ],
+      "nist_only": [
+        3.89,
+        3.13,
+        5.9
+      ]
+    },
+    {
+      "k": 8,
+      "none": [
+        7.54,
+        7.01,
+        7.76
+      ],
+      "line": [
+        5.16,
+        4.75,
+        8.04
+      ],
+      "add": [
+        4.82,
+        4.24,
+        5.47
+      ],
+      "nist_only": [
+        3.44,
+        2.75,
+        5.3
+      ]
+    },
+    {
+      "k": 16,
+      "none": [
+        7.49,
+        6.87,
+        7.98
+      ],
+      "line": [
+        4.91,
+        4.49,
+        5.39
+      ],
+      "add": [
+        4.32,
+        3.58,
+        5.15
+      ],
+      "nist_only": [
+        2.83,
+        2.2,
+        3.42
+      ]
+    }
+  ]
+}

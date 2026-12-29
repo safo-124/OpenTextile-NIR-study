@@ -1,0 +1,28 @@
+{
+  "samples": 70,
+  "max_difference_from_published_means": 6.955496965055374e-07,
+  "median_noise_reflectance": 0.0021807018053328154,
+  "median_snr": 253.82325897959615,
+  "median_snr_above_2500nm": 21.6778281403251,
+  "neighbour_spread_over_noise": 7.322639809765777,
+  "adjacent_band_noise_correlation": 0.37324847766090397,
+  "blocks": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "noise_left_after_averaging": [
+    1.0,
+    0.6257908344268799,
+    0.3655664026737213,
+    0.21279777586460114,
+    0.12764614820480347,
+    0.08019566535949707
+  ],
+  "column_excess": 6.254157357977736,
+  "column_profile_corr_within_sample_halves": 0.9326171278953552,
+  "column_profile_corr_between_samples": 0.9036772616344976
+}

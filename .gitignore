@@ -1,0 +1,16 @@
+data/*.csv
+data/*.zip
+data/SWIR-HSI/
+data/RGB/
+RGB/
+RGB.zip
+SWIR-HSI/
+SWIR-HSI.zip
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+data/cache/
+study/
+data/nist_nir_sort/
+data/example_file_reading.py
