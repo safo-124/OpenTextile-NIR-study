@@ -35,15 +35,12 @@ The main findings:
 
 ```mermaid
 flowchart LR
-    A["Image cube<br/>288 bands,<br/>953 to 2548 nm"] --> B["Mean spectrum<br/>of the textile"]
-    B --> C["Absorbance"]
-    C --> D["Savitzky-Golay<br/>smoothing"]
-    D --> E["Keep 1411<br/>to 2536 nm"]
-    E --> F["SNV: remove<br/>brightness<br/>differences"]
-    F --> G["PLS regression"]
-    G --> H["Natural fibre<br/>content (%)"]
-    F --> I["T² and Q check:<br/>does it look like<br/>the training data?"]
-    I --> J["Answer, or send to<br/>manual sorting"]
+    A["<b>Image cube</b><br/>288 bands,<br/>953 to 2548 nm"] --> B["<b>Mean spectrum</b><br/>of the textile"]
+    B --> C["<b>Preprocessing</b><br/>1. absorbance<br/>2. Savitzky-Golay filter<br/>3. keep 1411 to 2536 nm<br/>4. SNV: even out brightness"]
+    C --> D["<b>PLS regression</b>"]
+    D --> E["<b>Natural fibre<br/>content (%)</b>"]
+    C --> F["<b>T² and Q check</b><br/>like the training data?"]
+    F --> G["<b>Answer</b>, or send to<br/>manual sorting"]
 ```
 
 This is the article's own chain, plus the check at the end. The model is kept simple on purpose. With only 57 clean textiles, a larger one could easily
